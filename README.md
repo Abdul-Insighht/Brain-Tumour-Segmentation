@@ -1,87 +1,19 @@
-﻿<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Brain%20Tumour%20Segmentation&fontSize=32&fontColor=ffffff&animation=twinkling&fontAlignY=35"/>
-</div>
+# 3D Brain Tumor Segmentation (Attention U-Net + Interactive 3D MRI Viewer)
 
-# Brain-Tumour-Segmentation
+Volumetric 3D MRI brain tumor segmentation using attention-gated U-Net architectures (`Attention_Model_Clahe1024.py`, `DoubleAttention1024.py`) paired with an interactive 3D VTK/PyVista clinical visualization app.
 
-Brain tumor segmentation using Attention U-Net on BraTS 2020 dataset achieving 99.64% accuracy and 0.986 IoU.
+## Uniqueness & Key Capabilities
+- **Double-Attention & CLAHE Volumetric Pipeline**: Combines CLAHE contrast enhancement (`DataPreprocessing.py`, `PreprocessingOverall.py`) with 3D attention-gated U-Net (`segmentation_models_3D`) to suppress irrelevant background brain tissue and focus on tumor sub-regions.
+- **Interactive 3D NIfTI Mesh Rendering**: Loads `.nii` MRI volumes via `nibabel` and renders smoothed 3D brain & tumor meshes directly in the browser using `VTK`, `PyVista`, and `stpyvista` (`app.py`).
+- **Benchmark Result**: Achieved **99.64% validation accuracy** and **0.986 IoU** on BraTS 2020 MRI volumes.
 
----
-
-## Project Status: COMPLETE & READY FOR DEPLOYMENT
-
-![GitHub stars](https://img.shields.io/github/stars/Abdul-Insighht/=social)
-![GitHub forks](https://img.shields.io/github/forks/Abdul-Insighht/=social)
-
----
-
-## Tech Stack
-
-```
-Python, TensorFlow, Keras, Attention U-Net, Medical Imaging
-```
-
----
-
-## Getting Started
-
-1. **Clone the repository**
+## Quick Start
 ```bash
 git clone https://github.com/Abdul-Insighht/Brain-Tumour-Segmentation.git
 cd Brain-Tumour-Segmentation
-```
-
-2. **Install dependencies**
-```bash
 pip install -r requirements.txt
+streamlit run app.py
 ```
 
-3. **Run the project**
-```bash
-python main.py
-```
-
----
-
-## Quick Links
-
-[Star this repo](https://github.com/Abdul-Insighht/Brain-Tumour-Segmentation)  [Report Bug](https://github.com/Abdul-Insighht/Brain-Tumour-Segmentation/issues)  [Request Feature](https://github.com/Abdul-Insighht/Brain-Tumour-Segmentation/issues)
-
----
-
-Made with using Python & AI Technologies Demonstration by **Abdul-Insighht** - Data Science Specialist | AI Agent & Agentic AI Developer
-
----
-
-##Author
-
-<table>
-<tr>
-<td>
-
-**Hafiz Abdul Rehman**  
-[Abdul-Insighht](https://github.com/Abdul-Insighht) he/him  
-**Data Science Specialist | AI Agent & Agentic AI Developer**
-
-[![GitHub](https://img.shields.io/badge/GitHub-Abdul--Insighht-181717?style=flat-square&logo=github)](https://github.com/Abdul-Insighht)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
-
-</td>
-</tr>
-</table>
-
----
-
-## License
-
-This project is licensed under the **MIT License**.
-
----
-
-<div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer"/>
-</div>
-
-<div align="center">
-  <sub>From <a href="https://github.com/Abdul-Insighht">Abdul-Insighht</a> Passionate about AI, ML, and solving real-world problems</sub>
-</div>
+## Author
+**Hafiz Abdul Rehman** — [GitHub](https://github.com/Abdul-Insighht) · [LinkedIn](https://www.linkedin.com/in/hafiz-abdul-rehman-9990ab329/)
