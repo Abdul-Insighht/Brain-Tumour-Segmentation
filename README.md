@@ -1,5 +1,11 @@
 # Brain Tumor Segmentation — Attention U-Net & Interactive 3D MRI Viewer
 
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
+[![TensorFlow](https://img.shields.io/badge/TensorFlow-Attention%20U--Net-FF6F00?logo=tensorflow&logoColor=white)](https://www.tensorflow.org/)
+[![3D Viewer](https://img.shields.io/badge/Visualization-VTK%20%2B%20PyVista%20%2B%20Streamlit-FF4B4B)](https://streamlit.io/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](./LICENSE)
+
+
 End-to-end **MRI Brain Tumor Segmentation** system combining **CLAHE contrast enhancement**, an **Attention-Gated U-Net**, and an interactive **3D NIfTI Brain & Tumor Mesh Visualizer** powered by **VTK, PyVista, and Streamlit**.
 
 ## Overview
@@ -70,3 +76,13 @@ python main.py --data-dir /path/to/BraTS2020 --epochs 80 --batch-size 5
 
 ## License
 Licensed under the **MIT License** ([`LICENSE`](./LICENSE)).
+
+## Citation
+```bibtex
+@misc{rehman2026braintumorsegmentation,
+  title={Brain Tumor Segmentation Using Attention U-Net and Interactive 3D MRI Visualization},
+  author={Rehman, Hafiz Abdul},
+  year={2026},
+  howpublished={\url{https://github.com/Abdul-Insighht/Brain-Tumour-Segmentation}}
+}
+```
